@@ -1,0 +1,159 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: Zain, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-display: swap;
+  font-family: Zain;
+  font-style: normal;
+  font-weight: 400;
+  src: url("../webfonts/zain-v3-arabic_latin-regular.eot");
+  src: url("../webfonts/zain-v3-arabic_latin-regular.eot?#iefix")
+      format("embedded-opentype"),
+    url("../webfonts/zain-v3-arabic_latin-regular.woff2") format("woff2"),
+    url("../webfonts/zain-v3-arabic_latin-regular.woff") format("woff"),
+    url("../webfonts/zain-v3-arabic_latin-regular.ttf") format("truetype"),
+    url("../webfonts/zain-v3-arabic_latin-regular.svg#Zain") format("svg");
+}
+@font-face {
+  font-display: swap;
+  font-family: Zain;
+  font-style: normal;
+  font-weight: 700;
+  src: url("../webfonts/zain-v3-arabic_latin-700.eot");
+  src: url("../webfonts/zain-v3-arabic_latin-700.eot?#iefix")
+      format("embedded-opentype"),
+    url("../webfonts/zain-v3-arabic_latin-700.woff2") format("woff2"),
+    url("../webfonts/zain-v3-arabic_latin-700.woff") format("woff"),
+    url("../webfonts/zain-v3-arabic_latin-700.ttf") format("truetype"),
+    url("../webfonts/zain-v3-arabic_latin-700.svg#Zain") format("svg");
+}
+@font-face {
+  font-display: swap;
+  font-family: Zain;
+  font-style: normal;
+  font-weight: 800;
+  src: url("../webfonts/zain-v3-arabic_latin-800.eot");
+  src: url("../webfonts/zain-v3-arabic_latin-800.eot?#iefix")
+      format("embedded-opentype"),
+    url("../webfonts/zain-v3-arabic_latin-800.woff2") format("woff2"),
+    url("../webfonts/zain-v3-arabic_latin-800.woff") format("woff"),
+    url("../webfonts/zain-v3-arabic_latin-800.ttf") format("truetype"),
+    url("../webfonts/zain-v3-arabic_latin-800.svg#Zain") format("svg");
+}
+@font-face {
+  font-display: swap;
+  font-family: Zain;
+  font-style: normal;
+  font-weight: 900;
+  src: url("../webfonts/zain-v3-arabic_latin-900.eot");
+  src: url("../webfonts/zain-v3-arabic_latin-900.eot?#iefix")
+      format("embedded-opentype"),
+    url("../webfonts/zain-v3-arabic_latin-900.woff2") format("woff2"),
+    url("../webfonts/zain-v3-arabic_latin-900.woff") format("woff"),
+    url("../webfonts/zain-v3-arabic_latin-900.ttf") format("truetype"),
+    url("../webfonts/zain-v3-arabic_latin-900.svg#Zain") format("svg");
+}
+.animate-fadeInUp {
+  animation: 1s forwards fadeInUp;
+}
+.animate-fadeInLeft {
+  animation: 1s forwards fadeInLeft;
+}
+.animate-fadeInRight {
+  animation: 1s forwards fadeInRight;
+}
+.delay-700 {
+  animation-delay: 0.7s;
+}
+.delay-1300 {
+  animation-delay: 1.3s;
+}
+.animate-bounceIn {
+  animation: 1s forwards bounceIn;
+}
+.delay-600 {
+  animation-delay: 0.6s;
+}
+.delay-900 {
+  animation-delay: 0.9s;
+}
+#mobile-menu {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.4s, opacity 0.4s;
+}
+#mobile-menu.open {
+  max-height: 1000px;
+  opacity: 1;
+}
+.mobile-link {
+  transform: translateX(-20px);
+  opacity: 0;
+  transition: transform 0.4s, opacity 0.4s;
+}
+.mobile-link.show {
+  transform: translateX(0);
+  opacity: 1;
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.slider {
+  color: #ef4444;
+}
+input[type="file"] {
+  display: none;
+}
